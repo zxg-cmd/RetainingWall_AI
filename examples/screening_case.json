@@ -1,0 +1,57 @@
+{
+  "project": {
+    "project_name": "Illustrative dry-backfill screening",
+    "engineering_category": "permanent retaining wall",
+    "wall_height_m": 4.0,
+    "backfill_slope_deg": 0.0,
+    "backfill_layers": [
+      {
+        "thickness_m": 4.0,
+        "soil_unit_weight_kn_m3": 18.0,
+        "friction_angle_deg": 30.0,
+        "cohesion_kpa": 0.0
+      }
+    ],
+    "groundwater_level_below_grade_m": null,
+    "surface_load_type": "uniform",
+    "surcharge_kpa": 0.0,
+    "seismic_enabled": false,
+    "foundation_layers": [
+      {
+        "description": "Dense granular foundation layer",
+        "thickness_m": 10.0,
+        "soil_unit_weight_kn_m3": 19.0,
+        "friction_angle_deg": 32.0,
+        "cohesion_kpa": 0.0
+      }
+    ],
+    "base_friction_angle_deg": 30.0,
+    "wall_type_constraints": ["gravity", "cantilever"],
+    "construction_constraints": [],
+    "site_constraints": [],
+    "standard_edition": "User-specified edition; verify before design",
+    "analysis_mode": "screening"
+  },
+  "gravity": {
+    "name": "Gravity",
+    "wall": {
+      "height_m": 4.0,
+      "base_width_m": 3.2,
+      "top_width_m": 2.8,
+      "front_offset_m": 0.4,
+      "unit_weight_kn_m3": 24.0
+    },
+    "foundation_thickness_m": 0.5,
+    "foundation_concrete_unit_weight_kn_m3": 24.0
+  },
+  "cantilever": {
+    "name": "Cantilever",
+    "height_m": 4.0,
+    "base_width_m": 3.2,
+    "toe_width_m": 0.8,
+    "stem_thickness_m": 0.4,
+    "foundation_thickness_m": 0.5,
+    "concrete_unit_weight_kn_m3": 24.0,
+    "foundation_concrete_unit_weight_kn_m3": 24.0
+  }
+}
